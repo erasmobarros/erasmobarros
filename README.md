@@ -10,7 +10,7 @@ Construo APIs REST, arquiteturas distribuídas, soluções serverless na AWS e i
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erasmobarros)
 [![Demo Online](https://img.shields.io/badge/App_no_Ar_(EduPrompt)-059669?style=for-the-badge&logo=render&logoColor=white)](https://desafio-tecnico-ia-1.onrender.com)
 
-`📍 Pernambuco, Brasil` &nbsp;•&nbsp; `🎯 Em busca de estágio em Backend, Fullstack, Cloud ou Dados`
+`📍 Pernambuco, Brasil` &nbsp;•&nbsp; `🎯 Em busca de estágio em Backend, CRM, Cloud ou Dados`
 
 </div>
 
